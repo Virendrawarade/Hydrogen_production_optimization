@@ -1,0 +1,70 @@
+{
+  "solar": {
+    "capacity": 500,
+    "efficiency": 0.20
+  },
+  "wind": {
+    "capacity": 800,
+    "efficiency": 0.35
+  },
+  "hydropower": {
+    "capacity": 600,
+    "efficiency": 0.90
+  },
+  "storage": {
+    "capacity": 10000,
+    "storage_type": "pressurized",
+    "max_pressure": 700,
+    "efficiency": 0.98
+  },
+  "electrolysis_efficiency": 0.65,
+  "transportation": {
+    "primary_method": "pipeline",
+    "backup_method": "truck",
+    "routes": [
+      {
+        "id": "PIPE-001",
+        "distance": 150,
+        "method": "pipeline"
+      },
+      {
+        "id": "TRUCK-001",
+        "distance": 200,
+        "method": "truck"
+      },
+      {
+        "id": "RAIL-001",
+        "distance": 300,
+        "method": "rail"
+      },
+      {
+        "id": "SHIP-001",
+        "distance": 500,
+        "method": "ship"
+      }
+    ]
+  },
+  "demand_points": [
+    {
+      "location_id": "REFINERY-A",
+      "demand": 500,
+      "priority": 1
+    },
+    {
+      "location_id": "FUEL_CELL-B",
+      "demand": 300,
+      "priority": 2
+    },
+    {
+      "location_id": "INDUSTRY-C",
+      "demand": 400,
+      "priority": 3
+    }
+  ],
+  "system_parameters": {
+    "simulation_days": 30,
+    "sampling_interval_hours": 1,
+    "leakage_rate": 0.001,
+    "maintenance_efficiency_loss": 0.02
+  }
+}
